@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CATIE – Context-Aware Threat Intelligence Engine
 
 A local Python prototype for security-log preprocessing, attack type detection,
@@ -218,3 +219,6 @@ CATIE/
 └── tests/
     └── test_formulas.py
 ```
+=======
+# CATIE
+>>>>>>> 39ec46c4050353ece3c2761b3214a67b7d979bd2
